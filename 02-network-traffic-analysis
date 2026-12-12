@@ -1,1 +1,16 @@
+# Network Traffic Analysis
 
+## Project Overview
+Hands-on network traffic analysis to identify suspicious network activity and understand network protocols.
+
+## Technologies Used
+- Wireshark
+- Nmap
+- Kali Linux
+- Ubuntu Server
+
+## Skills Demonstrated
+- Packet capture and analysis
+- Network protocol analysis
+- Port scanning
+- Nmap scan detection
