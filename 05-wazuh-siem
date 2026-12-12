@@ -1,1 +1,20 @@
+# Wazuh SIEM Deployment and Monitoring
 
+## Project Overview
+Deployment and configuration of a centralized security monitoring environment using Wazuh SIEM.
+
+## Technologies Used
+- Wazuh Manager
+- Wazuh Indexer
+- Wazuh Dashboard
+- Wazuh Agents
+- Ubuntu Server
+- Kali Linux
+
+## Skills Demonstrated
+- SIEM installation and configuration
+- Endpoint agent deployment
+- Security event analysis
+- Log collection configuration
+- Detection rule validation
+- SIEM troubleshooting
