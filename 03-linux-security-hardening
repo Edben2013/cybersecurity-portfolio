@@ -1,1 +1,17 @@
+# Linux Security Hardening
 
+## Project Overview
+Implementation of Linux security controls to reduce system vulnerabilities and improve endpoint security.
+
+## Technologies Used
+- Ubuntu Server
+- UFW Firewall
+- OpenSSH
+- Linux CLI
+
+## Skills Demonstrated
+- Firewall configuration
+- SSH security hardening
+- User and permission management
+- Security updates
+- Linux log analysis
