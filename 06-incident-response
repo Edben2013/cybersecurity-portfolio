@@ -1,1 +1,19 @@
+# SOC Incident Investigation and Response
 
+## Project Overview
+Hands-on security investigations using endpoint logs, SIEM detection rules, and incident response methodologies.
+
+## Technologies Used
+- Wazuh SIEM
+- Wazuh Logtest
+- Ubuntu Server
+- Kali Linux
+- Journald
+
+## Skills Demonstrated
+- Alert triage
+- SSH event investigation
+- Detection gap analysis
+- Incident response methodology
+- Evidence analysis
+- Professional incident reporting
