@@ -10,6 +10,9 @@ I am passionate about expanding my technical knowledge through hands-on cybersec
 
 - CompTIA Security+
 - CompTIA Network+
+- TestOut IT Fundamentals Pro
+- TestOut PC Pro
+- uCertify Network Server Admin 1
 
 ## Technical Skills
 
