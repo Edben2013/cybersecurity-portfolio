@@ -1,1 +1,17 @@
+# Cybersecurity Home Lab Setup
 
+## Project Overview
+
+This project documents the virtual cybersecurity lab environment built for hands-on security training, network 
+analysis, vulnerability management, security monitoring, and incident response.
+
+## Technologies Used
+
+- Oracle VirtualBox
+- Kali Linux
+- Ubuntu Server
+- Wazuh SIEM
+
+## Documentation
+
+Detailed lab configuration and network architecture will be added as the portfolio is developed.
